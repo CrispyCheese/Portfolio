@@ -95,8 +95,8 @@ body {
 .profile-pic {
   width: 200px;
   height: 200px;
-  border-radius: 12px;       /* Makes it a circle; use 12px for a rounded square */
-  object-fit: cover;        /* Prevents image distortion if photo isn't square */
+  border-radius: 12px;       
+  object-fit: cover;        
   border: 2px solid var(--border-color);
 }
 
