@@ -232,7 +232,7 @@ body {
   font-size: 0.95rem;
 }
 
-/* Contact Form */
+/* Contact Form disabled due to no backend functionality in Github pages.
 .contact-form {
   display: flex;
   flex-direction: column;
@@ -268,7 +268,7 @@ body {
   margin-top: 0.75rem;
   font-size: 0.9rem;
   color: var(--accent);
-}
+}*/
 
 /* Footer */
 .site-footer {
